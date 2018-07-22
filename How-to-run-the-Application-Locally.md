@@ -1,2 +1,2 @@
-**How to run the Application Locally**
+# **How to run the Application Locally**
 ***
