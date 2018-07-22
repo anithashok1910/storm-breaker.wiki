@@ -1,4 +1,6 @@
-Welcome to the sprint-retro-board wiki!
+# Welcome to the sprint-retro-board wiki!
+***
+
 The Sprint Retro Board is designed based on the perspective of the two personas in an Agile Scrum Framework:
 * Scrum Master
 * Scrum Team members
@@ -7,7 +9,7 @@ As a **Scrum Master**, I want a Sprint Retrospective Tool through which I can co
 
 As a **Scrum Team member**, I want to join a Sprint Retrospective Tool that the Scrum master has created which is shared by him in the form of Link/ID and where I can share my views and points of concerns  and rate other such points and views anonymously.
 
-Steps from Scrum Master Perspective [Assuming the Retrospective tool is hosted or started locally in some machine]:
+**Steps from Scrum Master Perspective** [Assuming the Retrospective tool is hosted or started locally in some machine]:
 1. Open the URL in some browser
 1. Select the Create Retro Board Option
 1. Sign in with the general details
@@ -25,7 +27,7 @@ Steps from Scrum Master Perspective [Assuming the Retrospective tool is hosted o
 1. Post the image/PDF in the respective documentation portal of the organization
 1. Close the browser tab
 
-Steps from Scrum Team Member Perspective [Assuming the Retrospective tool is hosted or started locally in some machine]:
+**Steps from Scrum Team Member Perspective** [Assuming the Retrospective tool is hosted or started locally in some machine]:
 1. Open the URL in some browser
 1. Select the option to Join an existing Retro based on the Retro ID recieved
 1. Sign in with the general details
